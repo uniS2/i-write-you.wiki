@@ -19,7 +19,7 @@
 
 <br />
 
-## 📘스터디 담당
+## 📘스터디 기록
 
 - Supabase 기본 CRUD
 - Emotion 공식문서 설명
