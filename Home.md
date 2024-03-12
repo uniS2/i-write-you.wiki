@@ -7,11 +7,12 @@
 
 ### 🛠️마크업
 > 2024년 01월 17일 (수) ~ 01월 29일 (월) 오전 
-- [x] 보낸 편지함
-- [x] 받은 편지함
+- [x] [보낸/받은 편지함 페이지들](https://github.com/likelion-plus/i-write-you/pull/11) ✅
 
 ### ⭐기능구현
-> 3차: 2024년 03월 11일 (월) ~ 03월 15일 (금) 오전
+
+⭐ **3차 기능구현**
+> 2024년 03월 11일 (월) ~ 03월 15일 (금) 오전
 
 Hotel 페이지
 
@@ -23,15 +24,20 @@ Letter 페이지
 - [ ] 페이지네이션 UI 변경
 - [ ] 디바이스 높이에 맞게 반응형 레이아웃 적용
 
-> 2차: 2024년 02월 19일 (월) ~ 03월 06일 (수) 오전 <br />
-> Task 당 5일씩 (평일) + 3일 리팩토링 진행
-- [x] 보낸 편지함: 페이지네이션 ✅
-- [x] 받은 편지함: 페이지네이션 ✅
+<br />
 
-> 1차: 2024년 01월 30일 (화) ~ 02월 16일 (금) 오전 <br />
+⭐ **2차 기능구현**
+> 2024년 02월 19일 (월) ~ 03월 06일 (수) 오전 <br />
+> Task 당 5일씩 (평일) + 3일 리팩토링 진행
+- [x] [보낸/받은 편지함 페이지 - 페이지네이션 기능 구현](https://github.com/likelion-plus/i-write-you/pull/26) ✅
+
+<br />
+
+⭐ **1차 기능구현**
+> 2024년 01월 30일 (화) ~ 02월 16일 (금) 오전 <br />
 > Task 당 4일씩 + 2일 추가 구현
-- [x] [보낸 편지함](https://github.com/likelion-plus/i-write-you/issues/16) ✅
-- [x] [받은 편지함](https://github.com/likelion-plus/i-write-you/issues/19) ✅
+- [x] [보낸 편지함](https://github.com/likelion-plus/i-write-you/pull/23) ✅
+- [x] [받은 편지함](https://github.com/likelion-plus/i-write-you/pull/24) ✅
 
 
 <br />
